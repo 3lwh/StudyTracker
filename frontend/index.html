@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyTracker — know where your study time goes</title>
+<meta name="description" content="Track study tasks, time every session and get an automatic weekly report that shows how your estimates compare with reality.">
+<meta property="og:title" content="StudyTracker">
+<meta property="og:description" content="Track study tasks, time every session and get an automatic weekly report.">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Crect x='14' y='34' width='8' height='16' rx='2' fill='%23fff'/%3E%3Crect x='28' y='24' width='8' height='26' rx='2' fill='%23fff'/%3E%3Crect x='42' y='14' width='8' height='36' rx='2' fill='%23fbbf24'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#dashboard" aria-label="StudyTracker home">
+      <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect width="64" height="64" rx="14" fill="currentColor"/><rect x="14" y="34" width="8" height="16" rx="2" fill="var(--bg)"/><rect x="28" y="24" width="8" height="26" rx="2" fill="var(--bg)"/><rect x="42" y="14" width="8" height="36" rx="2" fill="var(--accent)"/></svg>
+      StudyTracker
+    </a>
+    <nav class="tabs" aria-label="Views">
+      <a href="#dashboard" data-view="dashboard">Dashboard</a>
+      <a href="#tasks" data-view="tasks">Tasks</a>
+      <a href="#report" data-view="report">Weekly report</a>
+    </nav>
+    <div id="timer" class="timer" hidden></div>
+  </div>
+</header>
+<div id="demo" class="demo" hidden></div>
+<main id="app" class="wrap" aria-live="polite"><p class="muted loading">Loading…</p></main>
+<div id="toast" class="toast" role="status" hidden></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
